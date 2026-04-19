@@ -1,0 +1,12 @@
+langchain
+langchain-community
+faiss-cpu
+sentence-transformers
+pymupdf
+pdfplumber
+python-docx
+streamlit
+torch
+transformers
+accelerate
+llama-cpp-python

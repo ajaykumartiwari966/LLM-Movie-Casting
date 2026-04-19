@@ -1,0 +1,8 @@
+D:\Movie Cast\LLM_RAG\
+├── app.py              # Streamlit chatbot UI
+├── ingestor.py         # PDF/DOCX/TXT text extraction
+├── embedder.py         # Convert text to vectors + FAISS index
+├── retriever.py        # Search relevant chunks from FAISS
+├── generator.py        # Llama 2 answer generation
+├── utils.py            # Shared helpers
+└── requirements.txt

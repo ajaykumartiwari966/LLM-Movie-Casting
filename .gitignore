@@ -1,0 +1,10 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+faiss_index/
+models/
+*.gguf
+*.h5
+*.npy
+.env
