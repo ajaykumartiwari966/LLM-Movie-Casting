@@ -1,8 +1,10 @@
 D:\Movie Cast\LLM_RAG\
-├── app.py              # Streamlit chatbot UI
-├── ingestor.py         # PDF/DOCX/TXT text extraction
-├── embedder.py         # Convert text to vectors + FAISS index
-├── retriever.py        # Search relevant chunks from FAISS
-├── generator.py        # Llama 2 answer generation
-├── utils.py            # Shared helpers
-└── requirements.txt
+├── app.py                  # Main Streamlit UI (updated)
+├── ingestor.py             # PDF/DOCX/TXT extraction (existing)
+├── image_processor.py      # NEW: OCR + face detect + AI caption
+├── video_processor.py      # NEW: Frame extract + audio transcribe
+├── embedder.py             # Vector embeddings (existing)
+├── retriever.py            # FAISS search (existing)
+├── generator.py            # Llama 2 answers (existing)
+├── utils.py                # Shared config (updated)
+└── requirements.txt        # Updated
